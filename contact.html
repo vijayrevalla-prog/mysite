@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | PMSHRI Kendriya Vidyalaya Machilipatnam</title>
+  <meta name="description" content="Get in touch with PMSHRI Kendriya Vidyalaya Machilipatnam. School contact numbers, email, physical address, inquiry form, and frequently asked questions.">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- FontAwesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Tricolor Band -->
+  <div class="tricolor-stripe"></div>
+
+  <!-- Accessibility and Language Bar -->
+  <div class="top-bar" role="contentinfo">
+    <div class="container">
+      <div class="gov-india-text">
+        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='16' height='16'><path fill='%23FFF' d='M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.53c-.26-.81-1-1.4-1.9-1.4h-1v-3c0-.55-.45-1-1-1h-6v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z'/></svg>" alt="Global Icon">
+        <span data-translate="gov-india">Government of India</span>
+      </div>
+      <div class="accessibility-controls">
+        <button id="dec-font" class="text-resize-btn" aria-label="Decrease text size">A-</button>
+        <button id="reset-font" class="text-resize-btn" aria-label="Reset text size">A</button>
+        <button id="inc-font" class="text-resize-btn" aria-label="Increase text size">A+</button>
+        <button id="toggle-contrast" class="theme-btn" aria-label="Toggle High Contrast Mode">
+          <i class="fa-solid fa-circle-half-stroke"></i>
+        </button>
+        <button id="toggle-lang" class="lang-btn" aria-label="Switch Language">हिन्दी</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Branding Header -->
+  <header class="main-header" role="banner">
+    <div class="container header-brand">
+      <div class="brand-left">
+        <svg class="logo-img" viewBox="0 0 100 100" width="70" height="70" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="45" fill="none" stroke="#800000" stroke-width="2" />
+          <path d="M50 15 L50 25 M32.5 22.5 L39.5 29.5 M17.5 40 L27.5 40 M32.5 57.5 L39.5 50.5 M50 65 L50 55 M67.5 57.5 L60.5 50.5 M82.5 40 L72.5 40 M67.5 22.5 L60.5 29.5" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" />
+          <circle cx="50" cy="40" r="14" fill="#D4AF37" />
+          <path d="M25 68 C35 60, 48 65, 50 72 C52 65, 65 60, 75 68 L75 48 C65 40, 52 45, 50 52 C48 45, 35 40, 25 48 Z" fill="#800000" stroke="#D4AF37" stroke-width="1.5" />
+          <line x1="50" y1="52" x2="50" y2="72" stroke="#D4AF37" stroke-width="2" />
+          <path d="M35 32 Q42 22 47 28 Q44 34 35 32 Z" fill="#FF9933" />
+          <path d="M65 32 Q58 22 53 28 Q56 34 65 32 Z" fill="#128807" />
+        </svg>
+        <div class="brand-text">
+          <h1 class="brand-title-hindi" data-translate="kv-brand-hindi">पीएम श्री केन्द्रीय विद्यालय मछलीपट्टनम</h1>
+          <h2 class="brand-title-english" data-translate="kv-brand-eng">PMSHRI KENDRIYA VIDYALAYA MACHILIPATNAM</h2>
+          <span class="brand-subtitle" data-translate="ministry-edu">Under Ministry of Education, Govt. of India</span>
+        </div>
+      </div>
+      <div class="brand-right">
+        <svg class="gov-logo" viewBox="0 0 120 60" width="100" height="50" xmlns="http://www.w3.org/2000/svg">
+          <rect width="120" height="60" rx="6" fill="#F8F9FA" stroke="#E2E8F0" stroke-width="2"/>
+          <text x="60" y="25" font-family="'Outfit', sans-serif" font-size="12" font-weight="800" fill="#800000" text-anchor="middle">PM SHRI</text>
+          <text x="60" y="42" font-family="'Outfit', sans-serif" font-size="9" font-weight="600" fill="#D4AF37" text-anchor="middle">SCHOOLS</text>
+          <line x1="20" y1="48" x2="100" y2="48" stroke="#128807" stroke-width="2"/>
+          <line x1="20" y1="48" x2="60" y2="48" stroke="#FF9933" stroke-width="2"/>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation Bar -->
+  <div class="nav-container">
+    <div class="container">
+      <nav class="navbar" role="navigation" aria-label="Main Navigation">
+        <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu">☰</button>
+        <ul id="nav-menu" class="nav-menu">
+          <li><a href="index.html" class="nav-link" data-translate="nav-home">Home</a></li>
+          <li class="nav-item">
+            <a href="about.html" class="nav-link" data-translate="nav-about">About Us</a>
+            <ul class="dropdown-menu">
+              <li><a href="about.html#history" class="dropdown-link" data-translate="nav-history">History</a></li>
+              <li><a href="about.html#vision" class="dropdown-link" data-translate="nav-vision">Vision & Mission</a></li>
+              <li><a href="about.html#vmc" class="dropdown-link" data-translate="nav-vmc">VMC Members</a></li>
+              <li><a href="about.html#staff" class="dropdown-link" data-translate="nav-staff">Staff Directory</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="academics.html" class="nav-link" data-translate="nav-academics">Academics</a>
+            <ul class="dropdown-menu">
+              <li><a href="academics.html#admissions" class="dropdown-link" data-translate="nav-admission">Admissions</a></li>
+              <li><a href="academics.html#calendar" class="dropdown-link" data-translate="nav-calendar">Academic Calendar</a></li>
+              <li><a href="academics.html#syllabus" class="dropdown-link" data-translate="nav-syllabus">Syllabus & Streams</a></li>
+            </ul>
+          </li>
+          <li><a href="gallery.html" class="nav-link" data-translate="nav-gallery">Gallery</a></li>
+          <li class="nav-item active"><a href="contact.html" class="nav-link" data-translate="nav-contact">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Page Banner -->
+  <section class="page-banner" aria-label="Contact Banner">
+    <div class="container">
+      <h2 class="page-banner-title" data-translate="nav-contact">Contact Us</h2>
+      <div class="breadcrumbs">
+        <a href="index.html" data-translate="nav-home">Home</a>
+        <i class="fa-solid fa-chevron-right" style="font-size: 0.75rem;"></i>
+        <span data-translate="nav-contact">Contact Us</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content Layout -->
+  <main class="container" style="margin: 3rem auto;">
+    
+    <div class="contact-grid">
+      
+      <!-- Contact details card -->
+      <section class="contact-info-card" aria-labelledby="contact-details-title">
+        <h3 id="contact-details-title" class="contact-info-title" data-translate="contact-card-title">Contact Info</h3>
+        <div class="contact-info-list">
+          
+          <div class="contact-info-item">
+            <i class="fa-solid fa-location-dot contact-info-icon"></i>
+            <div class="contact-info-text">
+              <strong data-translate="contact-address-lbl">Address</strong>
+              <p data-translate="contact-address">Gopal Nagar, By-Pass Road, Machilipatnam, Krishna District, Andhra Pradesh, PIN-521001</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <i class="fa-solid fa-phone contact-info-icon"></i>
+            <div class="contact-info-text">
+              <strong data-translate="contact-phone-lbl">Phone Numbers</strong>
+              <p>08672-231163, 08672-295678</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <i class="fa-solid fa-envelope contact-info-icon"></i>
+            <div class="contact-info-text">
+              <strong data-translate="contact-email-lbl">Email Address</strong>
+              <p>kvmachilipatnam@gmail.com</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <i class="fa-solid fa-clock contact-info-icon"></i>
+            <div class="contact-info-text">
+              <strong>Office Timings</strong>
+              <p>08:00 AM - 02:10 PM<br>(Monday to Saturday)</p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Feedback / Inquiry Form -->
+      <section class="contact-form-wrap" aria-labelledby="inquiry-form-title">
+        <h3 id="inquiry-form-title" style="color: var(--primary-color); font-weight: 800; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.5rem;" data-translate="form-title">Send Us a Message</h3>
+        
+        <!-- Form Alert Message -->
+        <div id="form-alert" style="display: none; padding: 1rem; background-color: #DEF7EC; color: #03543F; border-radius: var(--border-radius); border: 1px solid #BCF0DA; margin-bottom: 1.25rem; font-weight: 600;" data-translate="form-success">
+          Your message has been sent successfully! We will get back to you soon.
+        </div>
+
+        <form id="contact-form">
+          <div class="form-group">
+            <label for="name" class="form-label" data-translate="form-name">Full Name</label>
+            <input type="text" id="name" class="form-control" data-translate="form-name" required>
+          </div>
+          <div class="form-group">
+            <label for="email" class="form-label" data-translate="form-email">Email Address</label>
+            <input type="email" id="email" class="form-control" data-translate="form-email" required>
+          </div>
+          <div class="form-group">
+            <label for="subject" class="form-label" data-translate="form-subject">Subject</label>
+            <input type="text" id="subject" class="form-control" data-translate="form-subject" required>
+          </div>
+          <div class="form-group">
+            <label for="message" class="form-label" data-translate="form-message">Message</label>
+            <textarea id="message" class="form-control" rows="4" data-translate="form-message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;" data-translate="form-submit">Submit Message</button>
+        </form>
+      </section>
+
+    </div>
+
+    <!-- FAQ Accordion section -->
+    <section class="faq-section" aria-labelledby="faqs-title">
+      <h3 id="faqs-title" class="section-title" style="margin-bottom: 2rem;">Frequently Asked Questions (FAQs)</h3>
+      
+      <!-- FAQ 1 -->
+      <div class="faq-item">
+        <div class="faq-question">What are the school office hours and timings?</div>
+        <div class="faq-answer">
+          <p>The school timings are as follows:</p>
+          <ul style="list-style: disc; padding-left: 1.25rem; margin-top: 0.5rem;">
+            <li><strong>Classes I - II:</strong> 08:30 AM to 02:30 PM</li>
+            <li><strong>Classes III - XII:</strong> 08:00 AM to 02:10 PM</li>
+            <li><strong>Office Enquiries:</strong> 10:00 AM to 01:00 PM (Monday to Saturday)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- FAQ 2 -->
+      <div class="faq-item">
+        <div class="faq-question">How can I pay my child's fees online?</div>
+        <div class="faq-answer">
+          <p>KVS Fees are collected quarterly (Jan, Apr, Jul, Oct) online via the Union Bank of India KVS Fee Portal. Parents require a 15-digit Unique Student ID and the student's Date of Birth to log in, generate a challan, and pay fees via net banking, debit/credit cards, or UPI. A link is provided under our home page quick access tab.</p>
+        </div>
+      </div>
+
+      <!-- FAQ 3 -->
+      <div class="faq-item">
+        <div class="faq-question">What is the reservation policy for Class I admissions?</div>
+        <div class="faq-answer">
+          <p>Class I admissions follow KVS guidelines prioritizing: 25% seats for Right to Education (RTE) category, 15% for SC, 7.5% for ST, and 27% for OBC (Non-Creamy Layer). Remaining seats are allotted based on service priority categories of parents (Central Gov, State Gov, then private sector).</p>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Stylized vector location map -->
+    <section aria-labelledby="map-title" style="margin-top: 4rem;">
+      <h3 id="map-title" class="section-title" style="margin-bottom: 1.5rem;">School Campus Location Map</h3>
+      <div class="map-placeholder">
+        <svg class="map-svg" viewBox="0 0 800 350" xmlns="http://www.w3.org/2000/svg">
+          <!-- Canvas BG -->
+          <rect width="800" height="350" fill="#E8ECEF" />
+          
+          <!-- Grid Gridlines for design look -->
+          <path d="M 0,50 L 800,50 M 0,100 L 800,100 M 0,150 L 800,150 M 0,200 L 800,200 M 0,250 L 800,250 M 0,300 L 800,300" stroke="#DFE3E6" stroke-width="1" />
+          <path d="M 100,0 L 100,350 M 200,0 L 200,350 M 300,0 L 300,350 M 400,0 L 400,350 M 500,0 L 500,350 M 600,0 L 600,350 M 700,0 L 700,350" stroke="#DFE3E6" stroke-width="1" />
+          
+          <!-- Waterway / Krishna Canal -->
+          <path d="M -10,320 Q 300,330 810,310 L 810,350 L -10,350 Z" fill="#A5C7E8" opacity="0.6"/>
+          <text x="400" y="340" font-family="'Outfit', sans-serif" font-size="10" fill="#4A7599" text-anchor="middle" font-weight="bold">Krishna River Canal</text>
+
+          <!-- Roads -->
+          <!-- Machilipatnam Bypass Road (Major Highway) -->
+          <path d="M -10,130 L 810,180" stroke="#BAC1C6" stroke-width="34" stroke-linecap="round" fill="none" />
+          <path d="M -10,130 L 810,180" stroke="#3D4A54" stroke-width="28" stroke-dasharray="10 8" stroke-linecap="round" fill="none" />
+          <text x="250" y="145" transform="rotate(3.5, 250, 145)" font-family="'Outfit', sans-serif" font-size="11" fill="#FFF" font-weight="bold">Machilipatnam Bypass Road (NH 65)</text>
+
+          <!-- Gopal Nagar Secondary Road -->
+          <path d="M 450,165 L 490,325" stroke="#3D4A54" stroke-width="16" fill="none" stroke-linecap="square" />
+          <text x="495" y="240" transform="rotate(76, 495, 240)" font-family="'Outfit', sans-serif" font-size="10" fill="#3D4A54" font-weight="bold">Gopal Nagar Road</text>
+
+          <!-- Landmarks -->
+          <!-- Residential Area -->
+          <rect x="150" y="200" width="160" height="70" rx="8" fill="#D3D3D3" stroke="#BAC1C6" stroke-width="2"/>
+          <text x="230" y="240" font-family="'Outfit', sans-serif" font-size="11" fill="#718096" text-anchor="middle">Gopal Nagar Colony</text>
+
+          <!-- KV School Campus (14 Acres) -->
+          <rect x="530" y="50" width="220" height="200" rx="10" fill="#D5E8D4" stroke="#82B366" stroke-width="3" />
+          <text x="640" y="75" font-family="'Outfit', sans-serif" font-size="12" fill="#274E13" text-anchor="middle" font-weight="bold">KV SCHOOL CAMPUS</text>
+          
+          <!-- School building representation inside block -->
+          <rect x="560" y="100" width="70" height="90" rx="4" fill="#F8CECC" stroke="#B85450" stroke-width="2" />
+          <text x="595" y="140" font-family="'Outfit', sans-serif" font-size="10" fill="#B85450" text-anchor="middle" font-weight="bold">Academic</text>
+          <text x="595" y="155" font-family="'Outfit', sans-serif" font-size="10" fill="#B85450" text-anchor="middle" font-weight="bold">Block</text>
+          
+          <rect x="660" y="100" width="70" height="50" rx="4" fill="#FFF2CC" stroke="#D6B656" stroke-width="2" />
+          <text x="695" y="125" font-family="'Outfit', sans-serif" font-size="10" fill="#7A6010" text-anchor="middle" font-weight="bold">Playground</text>
+          
+          <!-- Entrance Gate -->
+          <path d="M 530,195 L 485,190" stroke="#800000" stroke-width="6" stroke-linecap="round"/>
+          <circle cx="485" cy="190" r="4" fill="#D4AF37"/>
+          <text x="500" y="210" font-family="'Outfit', sans-serif" font-size="9" fill="#800000" font-weight="bold">Main Gate</text>
+
+          <!-- Pin marker on KV -->
+          <g transform="translate(595,120)">
+            <path d="M 0,0 C -10,-10 -15,-20 -15,-30 C -15,-40 -5,-45 0,-45 C 5,-45 15,-40 15,-30 C 15,-20 10,-10 0,0 Z" fill="#800000" stroke="#FFF" stroke-width="1.5" />
+            <circle cx="0" cy="-30" r="5" fill="#D4AF37" />
+          </g>
+          <text x="595" y="70" font-family="'Outfit', sans-serif" font-size="9" fill="#FFF" font-weight="bold"></text>
+        </svg>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="main-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div>
+        <h4 class="footer-col-title">PMSHRI KV Machilipatnam</h4>
+        <p style="font-size: 0.9rem; line-height: 1.6; color: rgba(255,255,255,0.7);" data-translate="footer-about">
+          PMSHRI Kendriya Vidyalaya Machilipatnam is a co-educational government school in Krishna District, Andhra Pradesh, under Kendriya Vidyalaya Sangathan (KVS), New Delhi.
+        </p>
+        <div class="footer-social-links">
+          <a href="#" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" class="social-btn" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-col-title" data-translate="footer-quick">Quick Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html" data-translate="nav-home">Home</a></li>
+          <li><a href="about.html" data-translate="nav-about">About Us</a></li>
+          <li><a href="academics.html" data-translate="nav-academics">Academics</a></li>
+          <li><a href="gallery.html" data-translate="nav-gallery">Gallery</a></li>
+          <li><a href="contact.html" data-translate="nav-contact">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-col-title" data-translate="footer-gov">External Portals</h4>
+        <ul class="footer-links">
+          <li><a href="https://kvsangathan.nic.in" target="_blank">KVS HQ New Delhi</a></li>
+          <li><a href="https://cbse.gov.in" target="_blank">CBSE Portal</a></li>
+          <li><a href="https://ncert.nic.in" target="_blank">NCERT Website</a></li>
+          <li><a href="https://education.gov.in" target="_blank">Ministry of Education</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-col-title" data-translate="nav-contact">Contact Us</h4>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-location-dot footer-contact-icon"></i>
+          <span style="font-size: 0.9rem;" data-translate="contact-address">Gopal Nagar, By-Pass Road, Machilipatnam, Krishna District, Andhra Pradesh, PIN-521001</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-phone footer-contact-icon"></i>
+          <span style="font-size: 0.9rem;">08672-231163, 295678</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-envelope footer-contact-icon"></i>
+          <span style="font-size: 0.9rem;">kvmachilipatnam@gmail.com</span>
+        </div>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <div>
+        <p data-translate="footer-copy">© 2026 PMSHRI Kendriya Vidyalaya Machilipatnam. All rights reserved.</p>
+        <p style="font-size: 0.75rem; margin-top: 0.25rem;" data-translate="footer-nic">Website designed and developed inspired by NIC standards.</p>
+      </div>
+      <div class="visitor-badge">
+        <i class="fa-solid fa-users"></i>
+        <span data-translate="footer-visitor">Visitor Count</span>
+        <span class="visitor-count">0014285</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/script.js"></script>
+  <!-- Local script for form submission feedback -->
+  <script>
+    const form = document.getElementById('contact-form');
+    const alertBox = document.getElementById('form-alert');
+
+    if (form && alertBox) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault(); // Don't reload
+        
+        // Show success alert
+        alertBox.style.display = 'block';
+        
+        // Reset fields
+        form.reset();
+        
+        // Scroll to alert
+        alertBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        
+        // Hide alert after 8 seconds
+        setTimeout(() => {
+          alertBox.style.display = 'none';
+        }, 8000);
+      });
+    }
+  </script>
+</body>
+</html>

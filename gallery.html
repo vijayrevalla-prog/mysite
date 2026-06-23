@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | PMSHRI Kendriya Vidyalaya Machilipatnam</title>
+  <meta name="description" content="Photo gallery showcasing school campus, science laboratories, computer labs, sports events, and cultural celebrations at PMSHRI Kendriya Vidyalaya Machilipatnam.">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- FontAwesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Tricolor Band -->
+  <div class="tricolor-stripe"></div>
+
+  <!-- Accessibility and Language Bar -->
+  <div class="top-bar" role="contentinfo">
+    <div class="container">
+      <div class="gov-india-text">
+        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='16' height='16'><path fill='%23FFF' d='M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.53c-.26-.81-1-1.4-1.9-1.4h-1v-3c0-.55-.45-1-1-1h-6v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z'/></svg>" alt="Global Icon">
+        <span data-translate="gov-india">Government of India</span>
+      </div>
+      <div class="accessibility-controls">
+        <button id="dec-font" class="text-resize-btn" aria-label="Decrease text size">A-</button>
+        <button id="reset-font" class="text-resize-btn" aria-label="Reset text size">A</button>
+        <button id="inc-font" class="text-resize-btn" aria-label="Increase text size">A+</button>
+        <button id="toggle-contrast" class="theme-btn" aria-label="Toggle High Contrast Mode">
+          <i class="fa-solid fa-circle-half-stroke"></i>
+        </button>
+        <button id="toggle-lang" class="lang-btn" aria-label="Switch Language">हिन्दी</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Branding Header -->
+  <header class="main-header" role="banner">
+    <div class="container header-brand">
+      <div class="brand-left">
+        <svg class="logo-img" viewBox="0 0 100 100" width="70" height="70" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="45" fill="none" stroke="#800000" stroke-width="2" />
+          <path d="M50 15 L50 25 M32.5 22.5 L39.5 29.5 M17.5 40 L27.5 40 M32.5 57.5 L39.5 50.5 M50 65 L50 55 M67.5 57.5 L60.5 50.5 M82.5 40 L72.5 40 M67.5 22.5 L60.5 29.5" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" />
+          <circle cx="50" cy="40" r="14" fill="#D4AF37" />
+          <path d="M25 68 C35 60, 48 65, 50 72 C52 65, 65 60, 75 68 L75 48 C65 40, 52 45, 50 52 C48 45, 35 40, 25 48 Z" fill="#800000" stroke="#D4AF37" stroke-width="1.5" />
+          <line x1="50" y1="52" x2="50" y2="72" stroke="#D4AF37" stroke-width="2" />
+          <path d="M35 32 Q42 22 47 28 Q44 34 35 32 Z" fill="#FF9933" />
+          <path d="M65 32 Q58 22 53 28 Q56 34 65 32 Z" fill="#128807" />
+        </svg>
+        <div class="brand-text">
+          <h1 class="brand-title-hindi" data-translate="kv-brand-hindi">पीएम श्री केन्द्रीय विद्यालय मछलीपट्टनम</h1>
+          <h2 class="brand-title-english" data-translate="kv-brand-eng">PMSHRI KENDRIYA VIDYALAYA MACHILIPATNAM</h2>
+          <span class="brand-subtitle" data-translate="ministry-edu">Under Ministry of Education, Govt. of India</span>
+        </div>
+      </div>
+      <div class="brand-right">
+        <svg class="gov-logo" viewBox="0 0 120 60" width="100" height="50" xmlns="http://www.w3.org/2000/svg">
+          <rect width="120" height="60" rx="6" fill="#F8F9FA" stroke="#E2E8F0" stroke-width="2"/>
+          <text x="60" y="25" font-family="'Outfit', sans-serif" font-size="12" font-weight="800" fill="#800000" text-anchor="middle">PM SHRI</text>
+          <text x="60" y="42" font-family="'Outfit', sans-serif" font-size="9" font-weight="600" fill="#D4AF37" text-anchor="middle">SCHOOLS</text>
+          <line x1="20" y1="48" x2="100" y2="48" stroke="#128807" stroke-width="2"/>
+          <line x1="20" y1="48" x2="60" y2="48" stroke="#FF9933" stroke-width="2"/>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation Bar -->
+  <div class="nav-container">
+    <div class="container">
+      <nav class="navbar" role="navigation" aria-label="Main Navigation">
+        <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu">☰</button>
+        <ul id="nav-menu" class="nav-menu">
+          <li><a href="index.html" class="nav-link" data-translate="nav-home">Home</a></li>
+          <li class="nav-item">
+            <a href="about.html" class="nav-link" data-translate="nav-about">About Us</a>
+            <ul class="dropdown-menu">
+              <li><a href="about.html#history" class="dropdown-link" data-translate="nav-history">History</a></li>
+              <li><a href="about.html#vision" class="dropdown-link" data-translate="nav-vision">Vision & Mission</a></li>
+              <li><a href="about.html#vmc" class="dropdown-link" data-translate="nav-vmc">VMC Members</a></li>
+              <li><a href="about.html#staff" class="dropdown-link" data-translate="nav-staff">Staff Directory</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="academics.html" class="nav-link" data-translate="nav-academics">Academics</a>
+            <ul class="dropdown-menu">
+              <li><a href="academics.html#admissions" class="dropdown-link" data-translate="nav-admission">Admissions</a></li>
+              <li><a href="academics.html#calendar" class="dropdown-link" data-translate="nav-calendar">Academic Calendar</a></li>
+              <li><a href="academics.html#syllabus" class="dropdown-link" data-translate="nav-syllabus">Syllabus & Streams</a></li>
+            </ul>
+          </li>
+          <li class="nav-item active"><a href="gallery.html" class="nav-link" data-translate="nav-gallery">Gallery</a></li>
+          <li><a href="contact.html" class="nav-link" data-translate="nav-contact">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Page Banner -->
+  <section class="page-banner" aria-label="Gallery Banner">
+    <div class="container">
+      <h2 class="page-banner-title" data-translate="nav-gallery">Gallery</h2>
+      <div class="breadcrumbs">
+        <a href="index.html" data-translate="nav-home">Home</a>
+        <i class="fa-solid fa-chevron-right" style="font-size: 0.75rem;"></i>
+        <span data-translate="nav-gallery">Gallery</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content Layout -->
+  <main class="container" style="margin: 3rem auto;">
+    
+    <!-- Filter category buttons -->
+    <div class="gallery-filter">
+      <button class="filter-btn active" data-filter="all" data-translate="tab-all">All</button>
+      <button class="filter-btn" data-filter="campus">Campus</button>
+      <button class="filter-btn" data-filter="labs">Laboratories</button>
+      <button class="filter-btn" data-filter="sports">Sports</button>
+      <button class="filter-btn" data-filter="events">Events</button>
+    </div>
+
+    <!-- Gallery Grid -->
+    <div class="gallery-grid">
+      
+      <!-- Item 1: Campus -->
+      <div class="gallery-item" data-category="campus">
+        <img class="gallery-img" src="assets/campus1.png" alt="Vidyalaya Main Campus Front Entrance View">
+        <div class="gallery-overlay">
+          <span class="gallery-overlay-cat">Campus</span>
+          <h4 class="gallery-overlay-title">Main Campus Front Entrance</h4>
+        </div>
+      </div>
+
+      <!-- Item 2: Labs -->
+      <div class="gallery-item" data-category="labs">
+        <img class="gallery-img" src="assets/campus2.png" alt="Students conducting experiments in Chemistry Laboratory">
+        <div class="gallery-overlay">
+          <span class="gallery-overlay-cat">Laboratories</span>
+          <h4 class="gallery-overlay-title">Chemistry Science Laboratory</h4>
+        </div>
+      </div>
+
+      <!-- Item 3: Campus -->
+      <div class="gallery-item" data-category="campus">
+        <img class="gallery-img" src="assets/campus1.png" alt="Lush green school assembly ground with pathways">
+        <div class="gallery-overlay">
+          <span class="gallery-overlay-cat">Campus</span>
+          <h4 class="gallery-overlay-title">Green Assembly Grounds</h4>
+        </div>
+      </div>
+
+      <!-- Item 4: Labs -->
+      <div class="gallery-item" data-category="labs">
+        <img class="gallery-img" src="assets/campus2.png" alt="Students utilizing desktop computers in Computer Science Lab">
+        <div class="gallery-overlay">
+          <span class="gallery-overlay-cat">Laboratories</span>
+          <h4 class="gallery-overlay-title">Computer Science Lab</h4>
+        </div>
+      </div>
+
+      <!-- Item 5: Sports -->
+      <div class="gallery-item" data-category="sports">
+        <img class="gallery-img" src="assets/campus1.png" alt="Annual Sports Meet track event and award ceremony">
+        <div class="gallery-overlay">
+          <span class="gallery-overlay-cat">Sports</span>
+          <h4 class="gallery-overlay-title">Annual Athletics Track Event</h4>
+        </div>
+      </div>
+
+      <!-- Item 6: Events -->
+      <div class="gallery-item" data-category="events">
+        <img class="gallery-img" src="assets/campus2.png" alt="Independence day national flag hoisting ceremony and parade">
+        <div class="gallery-overlay">
+          <span class="gallery-overlay-cat">Events</span>
+          <h4 class="gallery-overlay-title">Flag Hoisting Ceremony</h4>
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- Lightbox Modal container -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image Viewer">
+    <div class="lightbox-content">
+      <button id="lightbox-close" class="lightbox-close" aria-label="Close image viewer">✕</button>
+      <img id="lightbox-img" class="lightbox-img" src="" alt="Full-screen image zoom">
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="main-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div>
+        <h4 class="footer-col-title">PMSHRI KV Machilipatnam</h4>
+        <p style="font-size: 0.9rem; line-height: 1.6; color: rgba(255,255,255,0.7);" data-translate="footer-about">
+          PMSHRI Kendriya Vidyalaya Machilipatnam is a co-educational government school in Krishna District, Andhra Pradesh, under Kendriya Vidyalaya Sangathan (KVS), New Delhi.
+        </p>
+        <div class="footer-social-links">
+          <a href="#" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" class="social-btn" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-col-title" data-translate="footer-quick">Quick Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html" data-translate="nav-home">Home</a></li>
+          <li><a href="about.html" data-translate="nav-about">About Us</a></li>
+          <li><a href="academics.html" data-translate="nav-academics">Academics</a></li>
+          <li><a href="gallery.html" data-translate="nav-gallery">Gallery</a></li>
+          <li><a href="contact.html" data-translate="nav-contact">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-col-title" data-translate="footer-gov">External Portals</h4>
+        <ul class="footer-links">
+          <li><a href="https://kvsangathan.nic.in" target="_blank">KVS HQ New Delhi</a></li>
+          <li><a href="https://cbse.gov.in" target="_blank">CBSE Portal</a></li>
+          <li><a href="https://ncert.nic.in" target="_blank">NCERT Website</a></li>
+          <li><a href="https://education.gov.in" target="_blank">Ministry of Education</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-col-title" data-translate="nav-contact">Contact Us</h4>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-location-dot footer-contact-icon"></i>
+          <span style="font-size: 0.9rem;" data-translate="contact-address">Gopal Nagar, By-Pass Road, Machilipatnam, Krishna District, Andhra Pradesh, PIN-521001</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-phone footer-contact-icon"></i>
+          <span style="font-size: 0.9rem;">08672-231163, 295678</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-envelope footer-contact-icon"></i>
+          <span style="font-size: 0.9rem;">kvmachilipatnam@gmail.com</span>
+        </div>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <div>
+        <p data-translate="footer-copy">© 2026 PMSHRI Kendriya Vidyalaya Machilipatnam. All rights reserved.</p>
+        <p style="font-size: 0.75rem; margin-top: 0.25rem;" data-translate="footer-nic">Website designed and developed inspired by NIC standards.</p>
+      </div>
+      <div class="visitor-badge">
+        <i class="fa-solid fa-users"></i>
+        <span data-translate="footer-visitor">Visitor Count</span>
+        <span class="visitor-count">0014285</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/script.js"></script>
+</body>
+</html>
